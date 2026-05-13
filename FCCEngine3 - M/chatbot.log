@@ -1,0 +1,92 @@
+2025-02-14 14:27:48,000 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 14:27:48,000 - [33mPress CTRL+C to quit[0m
+2025-02-14 14:27:48,001 -  * Restarting with stat
+2025-02-14 14:27:48,786 -  * Debugger is active!
+2025-02-14 14:27:48,788 -  * Debugger PIN: 139-873-384
+2025-02-14 15:08:30,904 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:08:30,905 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:08:30,907 -  * Restarting with stat
+2025-02-14 15:08:32,001 -  * Debugger is active!
+2025-02-14 15:08:32,006 -  * Debugger PIN: 139-873-384
+2025-02-14 15:09:24,822 - 127.0.0.1 - - [14/Feb/2025 15:09:24] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:15:01,621 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:15:01,621 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:15:01,622 -  * Restarting with stat
+2025-02-14 15:15:02,367 -  * Debugger is active!
+2025-02-14 15:15:02,369 -  * Debugger PIN: 139-873-384
+2025-02-14 15:15:06,439 - 127.0.0.1 - - [14/Feb/2025 15:15:06] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:17:23,128 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:17:23,128 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:17:23,131 -  * Restarting with stat
+2025-02-14 15:17:24,144 -  * Debugger is active!
+2025-02-14 15:17:24,146 -  * Debugger PIN: 139-873-384
+2025-02-14 15:17:30,866 - 127.0.0.1 - - [14/Feb/2025 15:17:30] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:18:19,597 - 127.0.0.1 - - [14/Feb/2025 15:18:19] "GET /faqs HTTP/1.1" 200 -
+2025-02-14 15:18:19,692 - 127.0.0.1 - - [14/Feb/2025 15:18:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-02-14 15:21:02,966 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:21:02,966 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:21:02,967 -  * Restarting with stat
+2025-02-14 15:21:04,028 -  * Debugger is active!
+2025-02-14 15:21:04,030 -  * Debugger PIN: 139-873-384
+2025-02-14 15:21:07,736 - 127.0.0.1 - - [14/Feb/2025 15:21:07] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:23:30,184 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:23:30,184 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:23:30,185 -  * Restarting with stat
+2025-02-14 15:23:31,159 -  * Debugger is active!
+2025-02-14 15:23:31,161 -  * Debugger PIN: 139-873-384
+2025-02-14 15:23:33,194 - 127.0.0.1 - - [14/Feb/2025 15:23:33] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:26:41,652 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:26:41,652 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:26:41,654 -  * Restarting with stat
+2025-02-14 15:26:42,607 -  * Debugger is active!
+2025-02-14 15:26:42,610 -  * Debugger PIN: 139-873-384
+2025-02-14 15:26:44,806 - 127.0.0.1 - - [14/Feb/2025 15:26:44] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:37:56,940 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:37:56,940 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:37:56,942 -  * Restarting with stat
+2025-02-14 15:38:00,627 -  * Debugger is active!
+2025-02-14 15:38:00,629 -  * Debugger PIN: 139-873-384
+2025-02-14 15:39:11,614 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-02-14 15:39:11,615 - Error occurred: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your-api*****here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-02-14 15:39:11,616 - 127.0.0.1 - - [14/Feb/2025 15:39:11] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-02-14 15:39:11,621 - 127.0.0.1 - - [14/Feb/2025 15:39:11] "GET /faqs HTTP/1.1" 200 -
+2025-02-14 15:39:11,628 - 127.0.0.1 - - [14/Feb/2025 15:39:11] "POST /reset HTTP/1.1" 200 -
+2025-02-14 15:40:59,321 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.205:5000
+2025-02-14 15:40:59,321 - [33mPress CTRL+C to quit[0m
+2025-02-14 15:40:59,323 -  * Restarting with stat
+2025-02-14 15:41:02,519 -  * Debugger is active!
+2025-02-14 15:41:02,520 -  * Debugger PIN: 139-873-384
+2025-02-14 15:41:08,173 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 15:41:08,177 - User (123): What programs does FCC offer?
+2025-02-14 15:41:08,177 - Bot: FCC offers diploma programs, certificate courses, IT certifications, workshops, and English language courses. Please specify which category you'd like to learn more about.
+2025-02-14 15:41:09,535 - 127.0.0.1 - - [14/Feb/2025 15:41:09] "POST /chat HTTP/1.1" 200 -
+2025-02-14 15:41:09,541 - 127.0.0.1 - - [14/Feb/2025 15:41:09] "GET /faqs HTTP/1.1" 200 -
+2025-02-14 15:41:09,546 - 127.0.0.1 - - [14/Feb/2025 15:41:09] "POST /reset HTTP/1.1" 200 -
+2025-02-14 15:43:52,253 - 127.0.0.1 - - [14/Feb/2025 15:43:52] "[35m[1mGET /stt HTTP/1.1[0m" 500 -
